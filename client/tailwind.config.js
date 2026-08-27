@@ -1,0 +1,76 @@
+/** Tailwind wired to the Crypto Planet design-guide tokens. */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  darkMode: 'class',
+  corePlugins: { preflight: false }, // Ant Design ships its own reset
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        primary: {
+          50: '#E2F2FF',
+          100: '#B9DDFF',
+          200: '#8AC8FF',
+          300: '#56B2FF',
+          400: '#25A1FF',
+          500: '#0091FF',
+          600: '#0083F8',
+          700: '#0070E4',
+          800: '#005FD2',
+          900: '#0B3EB3',
+        },
+        neutral: {
+          50: '#F7F8FA',
+          100: '#F0F1F5',
+          200: '#E9EAF0',
+          300: '#CCCED9',
+          400: '#AEB1BF',
+          500: '#9295A6',
+          600: '#6C7080',
+          700: '#545766',
+          800: '#262833',
+          900: '#090A0D',
+        },
+        success: {
+          50: '#ECFDF5',
+          100: '#D1FAE5',
+          200: '#A7F3D0',
+          300: '#6EE7B7',
+          400: '#34D399',
+          500: '#10B981',
+          600: '#059669',
+          700: '#047857',
+          800: '#065F46',
+          900: '#064E3B',
+        },
+        danger: {
+          50: '#FEF2F2',
+          100: '#FEE2E2',
+          200: '#FECACA',
+          300: '#FCA5A5',
+          400: '#F87171',
+          500: '#EF4444',
+          600: '#DC2626',
+          700: '#B91C1C',
+          800: '#991B1B',
+          900: '#7F1D1D',
+        },
+        surface: { dark: '#121318', darker: '#080808' },
+      },
+      boxShadow: {
+        // Drop Shadow.png — blur / y-offset / alpha
+        xs: '0 4px 8px rgba(9, 10, 13, 0.08)',
+        sm: '0 6px 12px rgba(9, 10, 13, 0.11)',
+        md: '0 9px 18px rgba(9, 10, 13, 0.15)',
+        lg: '0 13px 37px rgba(9, 10, 13, 0.21)',
+        xl: '0 20px 56px rgba(9, 10, 13, 0.29)',
+        'primary-sm': '0 6px 12px rgba(0, 131, 248, 0.11)',
+        'primary-md': '0 9px 18px rgba(0, 131, 248, 0.15)',
+        'primary-lg': '0 13px 37px rgba(0, 131, 248, 0.21)',
+      },
+    },
+  },
+  plugins: [],
+};
